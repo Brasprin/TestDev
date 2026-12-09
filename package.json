@@ -15,5 +15,6 @@
     "dev:courses": "npm --workspace services/courses run dev",
     "dev:grades": "npm --workspace services/grades run dev",
     "dev:audit": "npm --workspace services/audit run dev"
-  }
+  },
+  "overrides": {}
 }
